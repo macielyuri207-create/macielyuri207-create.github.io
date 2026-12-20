@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://macielyuri207-create.github.io/sitemap.xml

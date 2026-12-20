@@ -1,18 +1,24 @@
-# Explorando o Tempo — site oficial
+# ⏰ Explorando o Tempo — site oficial + loja
 
-Site bonito e moderno hospedado gratuitamente no **GitHub Pages**: https://macielyuri207-create.github.io/
+[![Site](https://img.shields.io/badge/🌐_Site-macielyuri207--create.github.io-blue?style=for-the-badge)](https://macielyuri207-create.github.io/)
+[![Loja](https://img.shields.io/badge/🔥_Loja-comprar_agora-green?style=for-the-badge)](https://macielyuri207-create.github.io/vendas.html)
+[![GitHub Pages](https://img.shields.io/badge/hospedado-GitHub_Pages-black?style=for-the-badge&logo=github)](https://pages.github.com/)
 
-Reúne os canais e produtos digitais do Maciel:
+História em Shorts todos os dias, animação explicativa 3D e produtos digitais — feitos com ferramentas gratuitas e open-source.
 
-- ⏰ **Explorando o Tempo** — história em Shorts todos os dias (YouTube, Instagram e TikTok)
-- 🧊 **Abre Aí 3D** — animação explicativa: por dentro das coisas do Brasil
-- 🏠 **DROSHI TECH** — casa e cozinha
+## 🛒 Produtos
 
-## Produtos
+| Produto | Preço | Link |
+|---|---|---|
+| 🏠 Kit Casa Organizada 2027 (48 páginas + planilha) | R$ 19,90 | [Comprar](https://pay.kiwify.com.br/RiMH169) |
+| 📦 Pack Shorts que Prendem (60 ideias + 15 roteiros) | R$ 27,00 | [Comprar](https://pay.kiwify.com.br/5PbPE6O) |
 
-- [Kit Casa Organizada 2027](https://pay.kiwify.com.br/RiMH169) — planner imprimível de 48 páginas + planilha de contas · R$ 19,90
-- [Pack Shorts que Prendem](https://pay.kiwify.com.br/5PbPE6O) — 60 ideias + 15 roteiros prontos · R$ 27,00
+## 🎬 Canais
 
-## Tecnologia
+- ⏰ [Explorando o Tempo](https://www.youtube.com/@Explorando.otempo) — história em 45 segundos
+- 🧊 [Abre Aí 3D](https://www.youtube.com/@abreai3d) — por dentro das coisas do Brasil
+- 🏠 [DROSHI TECH](https://www.instagram.com/droshitech/) — casa e cozinha
 
-HTML/CSS puro, sem framework, hospedado no GitHub Pages. Feito com ferramentas open-source e gratuitas.
+## 🐦‍🔥 Quer testar a Muse?
+
+Use meu código de convite ao entrar: **RUXGBC** (Configurações → Resgatar código de indicação, nas primeiras 48h).
